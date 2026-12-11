@@ -6,6 +6,11 @@
     {
       "matchPackagePatterns": ["*"],
       "groupName": "all dependencies"
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ],
   "prHourlyLimit": 0,
